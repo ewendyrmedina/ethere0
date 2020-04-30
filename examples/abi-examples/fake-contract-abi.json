@@ -214,5 +214,18 @@
     "payable": false,
     "type": "function",
     "gas": 783
+  },
+  {
+    "name": "__init__",
+    "outputs": [],
+    "inputs": [
+      { "type": "bytes32", "name": "_name" },
+      { "type": "bytes32", "name": "_symbol" },
+      { "type": "uint256", "name": "_decimals" },
+      { "type": "uint256", "name": "_supply" }
+    ],
+    "constant": false,
+    "payable": false,
+    "type": "constructor"
   }
 ]
